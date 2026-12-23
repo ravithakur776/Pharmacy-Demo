@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+
+# Local editor / IDE
+.vscode/
+.idea/
+
+# Local legacy backup dump (kept locally, excluded from repository)
+pharmacy-demo-index.txt
