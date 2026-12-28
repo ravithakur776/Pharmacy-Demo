@@ -824,7 +824,8 @@
             type="button"
             data-module="admin"
             aria-haspopup="dialog"
-            class="inline-flex min-h-[40px] cursor-pointer items-center justify-center gap-1.5 rounded-xl border border-slate-200/90 bg-white px-3 text-xs font-semibold text-ink shadow-subtle transition duration-200 hover:border-brand/35 hover:bg-brand-soft hover:text-brand active:scale-[0.98] xl:px-3.5"
+            hidden
+            class="hidden min-h-[40px] cursor-pointer items-center justify-center gap-1.5 rounded-xl border border-slate-200/90 bg-white px-3 text-xs font-semibold text-ink shadow-subtle transition duration-200 hover:border-brand/35 hover:bg-brand-soft hover:text-brand active:scale-[0.98] xl:px-3.5"
           >
             <i
               data-lucide="layout-dashboard"
@@ -948,12 +949,13 @@
             <span data-i18n="nav_contact_full">Location &amp; Contact</span>
           </a>
         </nav>
-        <div class="mt-3 grid grid-cols-1 gap-2.5 min-[400px]:grid-cols-2">
+        <div class="mt-3 grid grid-cols-1 gap-2.5">
           <button
             type="button"
             data-module="admin"
             aria-haspopup="dialog"
-            class="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-4 text-sm font-semibold text-ink transition hover:bg-clinical"
+            hidden
+            class="hidden min-h-[46px] items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-4 text-sm font-semibold text-ink transition hover:bg-clinical"
           >
             <i
               data-lucide="layout-dashboard"
@@ -1015,7 +1017,7 @@
                     class="h-3.5 w-3.5 text-emerald-600"
                     aria-hidden="true"
                   ></i>
-                  <span data-i18n="hero_badge">Verified Retail Pharmacy</span>
+                  <span data-i18n="hero_badge">Sample Demo Website</span>
                 </span>
               </div>
 
@@ -1256,7 +1258,7 @@
                               font-family="Inter, sans-serif"
                             >
                               <textPath href="#licenseSealCircle">
-                                VERIFIED LICENSE • SAMPLE DEMO • UP •
+                                SAMPLE DEMO • NOT A REAL LICENSE •
                               </textPath>
                             </text>
                           </g>
@@ -1316,7 +1318,7 @@
                             class="h-2 w-2 rounded-full bg-emerald-500"
                             aria-hidden="true"
                           ></span>
-                          <span data-i18n="badge_active_license">Active License</span>
+                          <span data-i18n="badge_active_license">Sample licence layout — your real details go here</span>
                         </span>
                       </div>
                     </div>
@@ -1696,7 +1698,7 @@
                       class="h-4 w-4 text-emerald-600"
                       aria-hidden="true"
                     ></i>
-                    <span data-i18n="pharm_verified">Verified Pharmacist on Duty</span>
+                    <span data-i18n="pharm_verified">Sample Pharmacist Layout</span>
                   </span>
                 </div>
 
@@ -2327,7 +2329,7 @@
                       <p
                         class="mt-3.5 text-[10px] font-bold uppercase tracking-[0.22em] text-gold-light"
                       >
-                        Verified Medical Store
+                        Sample Licence Layout
                       </p>
                       <h3
                         data-bind-store-name
@@ -3195,7 +3197,7 @@
     <section id="print-standee" aria-hidden="true">
       <div class="ps-card">
         <div class="ps-head">
-          <p class="ps-kicker">Verified Medical Store</p>
+          <p class="ps-kicker">Sample Licence Layout</p>
           <h2 class="ps-title" data-bind-store-name>
             Shree Krishna Medicos &amp; Pharmacy
           </h2>
@@ -4568,7 +4570,7 @@
       const I18N = {
         en: {
           topbar_text:
-            "UP Pharmacy Digital Compliance 2026 Verified · Weekly Stock Updated Online",
+            "Sample Pharmacy Demo · Your real licence & stock details go here",
           sample_demo_badge: "Sample Demo",
           nav_license: "License",
           nav_pharmacist: "Pharmacist",
@@ -4581,7 +4583,7 @@
           btn_admin_short: "Admin",
           btn_whatsapp_short: "WhatsApp",
           btn_wa_enquiry: "WhatsApp Enquiry",
-          hero_badge: "Verified Retail Pharmacy",
+          hero_badge: "Sample Demo Website",
           hero_subtitle:
             "Genuine medicines, supervised prescription dispensing, and transparent digital compliance for families in Krishna Nagar, Mathura.",
           cta_send_rx: "Send Prescription on WhatsApp",
@@ -4595,7 +4597,7 @@
           cert_subtitle: "Uttar Pradesh · State Drug Licensing Credentials",
           label_store_name: "Registered Store Name",
           store_type_desc: "Licensed Retail Medical Store · Mathura, UP",
-          badge_active_license: "Active License",
+          badge_active_license: "Sample licence layout — your real details go here",
           label_license_no: "Drug License Number",
           btn_copy: "Copy",
           label_license_cat: "License Category",
@@ -4622,7 +4624,7 @@
           pharm_intro:
             "Clear credentials and state pharmacy council registration help every patient know who supervises safe, compliant dispensing.",
           demo_portrait: "Demo Portrait",
-          pharm_verified: "Verified Pharmacist on Duty",
+          pharm_verified: "Sample Pharmacist Layout",
           pharm_role_desc:
             "Responsible for prescription verification, patient counselling, dosage clarity, and compliant dispensing.",
           label_uppc_reg: "UP Pharmacy Council Reg. No.",
@@ -4697,7 +4699,7 @@
         },
         hi: {
           topbar_text:
-            "यूपी फार्मेसी डिजिटल अनुपालन 2026 सत्यापित · साप्ताहिक स्टॉक ऑनलाइन अपडेटेड",
+            "सैंपल फार्मेसी डेमो · आपकी असली लाइसेंस और स्टॉक जानकारी यहाँ आएगी",
           sample_demo_badge: "सैंपल डेमो",
           nav_license: "लाइसेंस",
           nav_pharmacist: "फार्मासिस्ट",
@@ -4710,7 +4712,7 @@
           btn_admin_short: "एडमिन",
           btn_whatsapp_short: "WhatsApp",
           btn_wa_enquiry: "WhatsApp पूछताछ",
-          hero_badge: "सत्यापित रिटेल फार्मेसी",
+          hero_badge: "सैंपल डेमो वेबसाइट",
           hero_subtitle:
             "कृष्णा नगर, मथुरा के परिवारों के लिए असली दवाइयाँ, पंजीकृत फार्मासिस्ट की निगरानी और पारदर्शी डिजिटल अनुपालन।",
           cta_send_rx: "WhatsApp पर पर्चा भेजें",
@@ -4724,7 +4726,7 @@
           cert_subtitle: "उत्तर प्रदेश · राज्य ड्रग लाइसेंस विवरण",
           label_store_name: "पंजीकृत स्टोर नाम",
           store_type_desc: "लाइसेंस प्राप्त रिटेल मेडिकल स्टोर · मथुरा, उ.प्र.",
-          badge_active_license: "सक्रिय लाइसेंस",
+          badge_active_license: "सैंपल लाइसेंस लेआउट — आपकी असली जानकारी यहाँ आएगी",
           label_license_no: "ड्रग लाइसेंस नंबर",
           btn_copy: "कॉपी",
           label_license_cat: "लाइसेंस श्रेणी",
@@ -4751,7 +4753,7 @@
           pharm_intro:
             "स्पष्ट योग्यता और राज्य फार्मेसी काउंसिल पंजीकरण हर ग्राहक को सुरक्षित दवा वितरण का भरोसा देता है।",
           demo_portrait: "डेमो फोटो",
-          pharm_verified: "सत्यापित फार्मासिस्ट ड्यूटी पर",
+          pharm_verified: "सैंपल फार्मासिस्ट लेआउट",
           pharm_role_desc:
             "पर्चे की जाँच, खुराक मार्गदर्शन और नियमों के अनुसार सुरक्षित दवा वितरण के लिए उत्तरदायी।",
           label_uppc_reg: "यूपी फार्मेसी काउंसिल पंजीकरण सं.",
@@ -5920,7 +5922,7 @@
             icon: "award",
             eyebrow: "Registered Pharmacist Verification",
             title: escapeText(STORE_CONFIG.pharmacist.name),
-            body: `Qualification: <strong class="text-ink">${escapeText(STORE_CONFIG.pharmacist.qualification)}</strong><br>UP Pharmacy Council Reg. No.: <strong class="font-mono text-brand tabular-nums">${escapeText(STORE_CONFIG.pharmacist.regNo)}</strong><br>Status: <strong class="text-emerald-700">Verified Pharmacist on Duty (Sample)</strong>`,
+            body: `Qualification: <strong class="text-ink">${escapeText(STORE_CONFIG.pharmacist.qualification)}</strong><br>UP Pharmacy Council Reg. No.: <strong class="font-mono text-brand tabular-nums">${escapeText(STORE_CONFIG.pharmacist.regNo)}</strong><br>Status: <strong class="text-slate-700">Sample licence layout — your real details go here</strong>`,
             items: [
               "Council: Uttar Pradesh Pharmacy Council",
               "Registration status: Active in demo record",
@@ -7261,7 +7263,7 @@
         const copyUrlBtn = document.getElementById("copy-qr-url-btn");
         const urlLabel = document.getElementById("qr-target-url");
         const printImage = document.getElementById("print-qr-image");
-        const SAMPLE_STORE_URL = "https://rayvixdigital.in/demo-pharmacy";
+        const SAMPLE_STORE_URL = "https://pharmacy-demo-lilac.vercel.app/";
 
         function resolveTargetUrl() {
           const { protocol, href } = window.location;
